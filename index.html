@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cryptography Guide</title>
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/sims.css">
+</head>
+<body>
+<div class="app">
+
+  <!-- LEFT SIDEBAR: logo + unit / chapter / topic dropdown (built from js/data.js) -->
+  <aside class="side">
+    <div class="side-logo"><img src="assets/logo.png" alt="Logo"></div>
+    <nav class="nav" id="nav" aria-label="Course navigation"></nav>
+  </aside>
+
+  <!-- MAIN PANEL -->
+  <main class="main">
+    <header class="topbar">
+      <button class="tb-btn" id="menuBtn" aria-label="Menu"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
+      <div id="topTitle"></div>
+      <span class="tb-count" id="pageCount"></span>
+      <button class="tb-btn" id="prevBtn"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 6-6 6 6 6"/></svg><span class="lbl">Previous</span></button>
+      <button class="tb-btn" id="nextBtn"><span class="lbl">Next</span><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg></button>
+    </header>
+    <section class="page" id="page"></section>
+  </main>
+
+</div>
+
+<!-- content (edit this file to add units / chapters / topics) -->
+<script src="js/data.js"></script>
+<!-- engine -->
+<script src="js/icons.js"></script>
+<script src="js/engine.js"></script>
+<!-- 3D: Three.js (bundled, works offline) + helpers -->
+<script src="vendor/three.bundle.js"></script>
+<script src="js/kit3d.js"></script>
+<script src="js/props3d.js"></script>
+<!-- animations (all 3D) -->
+<script src="js/sims-a.js"></script>
+<script src="js/sims-b.js"></script>
+  <script src="js/sims-c.js"></script>
+<!-- app -->
+<script src="js/app.js"></script>
+</body>
+</html>
